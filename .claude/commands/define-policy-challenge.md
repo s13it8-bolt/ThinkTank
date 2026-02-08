@@ -1,0 +1,1 @@
+Use the Task tool to invoke the policy-challenge-definer agent. This agent will guide you through defining the specific policy challenge or research area that this think tank will explore, and will update the context files with this foundational information.

@@ -1,0 +1,59 @@
+# Claude Think Tank .gitignore
+
+# OS Files
+.DS_Store
+Thumbs.db
+*~
+
+# Temporary Files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Personal Notes (optional - uncomment if you want to keep personal notes private)
+# personal-notes/
+
+# Large Data Files (optional - uncomment if you want to exclude large data files)
+# data/large-datasets/
+# *.csv
+# *.xlsx
+
+# Generated Audio Files (optional - uncomment to exclude from repo)
+# audio/episodes/*.mp3
+# audio/episodes/*.wav
+
+# Generated PDFs (optional - uncomment to exclude from repo)
+# exports/pdf/*.pdf
+
+# Private Context (optional - create a private-context/ folder for sensitive materials)
+context/private/
+
+# API Keys or Secrets (if you accidentally create config files with keys)
+*.key
+*.secret
+secrets.*
+.env
+
+# Python virtual environments (if using scripts)
+venv/
+.venv/
+env/
+ENV/
+
+# Node modules (if using JS tools)
+node_modules/
+
+# Build outputs (if using build tools)
+dist/
+build/
+
+# Logs
+*.log
+logs/
